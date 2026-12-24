@@ -1,2 +1,2 @@
-# JHAG
+# Quickcalc
 Public
